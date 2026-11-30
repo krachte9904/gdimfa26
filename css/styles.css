@@ -241,16 +241,19 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 		width: var(--4-column);
 		margin-left: auto;
 		margin-right: auto;
+		background-color: aqua;
 	}
 	.showTitleHero h1{
 		display: block;
 		font-size: 16vw;
 		width: var(--4-column);
+		background-color: azure;
 	}
 	.showTitleHero h2 {
 		position: relative;
 		top: .5vw;
 		font-size: 4.5vw;
+		text-align: center;
 	}
 
 	.logoMark {
