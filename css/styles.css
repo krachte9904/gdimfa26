@@ -250,7 +250,6 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 		background-color: azure;
 	}
 	.showTitleHero h2 {
-		position: relative;
 		top: .5vw;
 		font-size: 4.5vw;
 		text-align: center;
