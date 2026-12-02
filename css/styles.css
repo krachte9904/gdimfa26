@@ -235,51 +235,123 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 
 	/* -----hero styles---------- */
 
-	
-
-	.showTitleHero{
-		width: var(--4-column);
-		margin-left: auto;
-		margin-right: auto;
-		background-color: aqua;
+	.hero {
+		padding-top: 6vw;
+		margin-bottom: 62vw;
 	}
-	.showTitleHero h1{
-		display: block;
-		font-size: 16vw;
-		width: var(--4-column);
-		background-color: azure;
-	}
-	.showTitleHero h2 {
-		top: .5vw;
-		font-size: 4.5vw;
-		text-align: center;
-	}
-
 	.logoMark {
 		position: relative;
+		margin-bottom: 17vw;
+	}
+	.logoMark img {
+		display: block;
+		width: var(--2-column);
+		height: auto;
+		margin-left: auto;
 	}
 	.logoMark .circle {
 		position: absolute;
-		/* top: -16vw ;
-        right: -14vw; */
-		top: min(-16vw, -164.6px);
-   		right: min(-14vw, -143px);
-		z-index: -1;
-		width: min(46.2890625vw, 580px);
-		height: min(46.2890625vw, 580px);
-		/* width: 46.2890625vw;
-		height: 46.2890625vw; */
+		top: -36vw;
+        right: -54vw;
+		width: 200vw;
+		height: 200vw;
 		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
  		mix-blend-mode: multiply;
 	}
-	.logoMark img {
+
+	.showTitleHero{
+		width: var(--4-column);
+		margin-left: auto;
+		margin-right: auto;
+		margin-bottom: 17vw;
+	}
+	.showTitleHero h1{
+		display: block;
+		font-size: 29vw;
+		width: var(--4-column);
+	}
+	.showTitleHero h2 {
+		top: .5vw;
+		font-size: 9.5vw;
+		text-align: center;
+	}
+
+	.showDateTime{
+		width: var(--3-column);
+		display: flex;
+		margin-bottom: 5vw;
+	}
+	.showDateTime h4{
+		display: block;
+		width: var(--4-column);
+		font-size: 4vw;
+	}
+	
+
+
+
+	
+
+
+
+
+	/* -----about styles---------- */
+	.about{
+	}
+	.aboutHeading{
+		margin-bottom: 15vw;
+		display: flex;
+		width: var(--3-column);
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 40vw;
+	}
+	.aboutHeading h3{
 		display: block;
 		width: var(--3-column);
-		height: var(--3-column);
-		margin-left: auto;
+		font-size: 8vw;
 	}
+	.aboutHeading .circle{
+		position: absolute;
+		left: -20vw;
+		width: 100vw;
+		height: 100vw;
+		background-color: var(--sky-blue);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+ 		mix-blend-mode: multiply;
+	}
+
+	.about{
+		margin-bottom: 50vw;
+	}
+
+
+	.aboutText{
+		position: relative;
+		margin-left: auto;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.aboutText .circle{
+		width: 140vw;
+		height: 140vw;
+		position: absolute;
+		background-color: var(--sunset);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+		mix-blend-mode: multiply;
+	}
+	.aboutText p {
+		width: var(--3-column);
+		font-size: 3.5vw;
+
+	}
+	
+	
 
 
 
@@ -393,6 +465,21 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 		--9-column: min(70.8984375vw, 907.5px);
 		--10-column: min(79.1015625vw, 1012.5px);
 		--1-gutter: min(2.9296875vw, 37.5px);
+
+		--hero-1-column: min(4.1015625vw, 52.5px);
+		--hero-2-column: min(10.25390625vw, 131.25px);
+		--hero-3-column: min(16.40625vw, 210px);
+		--hero-4-column: min(22.55859375vw, 288.75px);
+		--hero-5-column: min(28.7109375vw, 367.5px);
+		--hero-6-column: min(34.86328125vw, 446.25px);
+		--hero-7-column: min(41.015625vw, 525px);
+		--hero-8-column: min(47.16796875vw, 603.75px);
+		--hero-9-column: min(53.3203125vw, 682.5px);
+		--hero-10-column: min(59.47265625vw, 761.25px);
+		--hero-11-column: min(65.625vw, 840px);
+		--hero-12-column: min(71.77734375vw, 918.75px);
+
+		--hero-1-gutter: min(2.05078125vw, 26.25px);
 	}
 
 	h1{ /* ONLY FOR "COSM" */
@@ -508,47 +595,68 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	
 	
 	
-
+	/* .container{
+		background-color: aqua;
+	} */
 
 
 	/* -----hero styles---------- */
 
-	
+	.hero {
+		position: relative;
+		height: 100vh;
+		width: 100vw;
+		margin-bottom: 20vw;
+	}
 
-	.showTitleHero{
-		width: var(--10-column);
-		margin-left: auto;
-		margin-right: auto;
+	.showTitleHero{ 
+		position: absolute;
+		top: 20vh;
+		left: var(--hero-3-column);
+		width: var(--hero-10-column);
+		height: 22vw;
+
 	}
 	.showTitleHero h1{
 		display: block;
-		font-size: 16vw;
-		width: var(--6-column);
+		font-size: 14cqw;
+		font-size: min(14cqw, 190px);
+
+		/* font-size: 14vw; */
+		/* font-size: min(15vw, 153px); */
+		width: var(--hero-7-column);
 	}
 	.showTitleHero h2 span{
-		position: relative;
-		width: var(--4-column);
-		left: var(--5-column);
-		top: .5vw;
-		display: block;
-		font-size: 4.5vw;
-		/* font-size: min(4.5vw, 38px); */
+		text-align: right;
+		position: absolute;
+		width: var(--hero-4-column);
+		/* margin-right: var(--hero-2-column);
+		margin-left: auto; */
+		bottom: 5vw;
+		right: var(--hero-2-column);
 
+		margin-bottom: 1vw;
+		display: block;
+		font-size: 3.9cqw;
+		/* font-size: 4.3vw; */
+		/* font-size: min(4.5vw, 50px); */
 	}
+
 	.showTitleHero h2 span:nth-of-type(2){
-		position: relative;
-		left: var(--7-column);
-		top: 2vw;
+		right: 0vw;
+		bottom: 0vw;
 	}
 	.logoMark {
-		position: relative;
+		position: absolute;
+		top: 0;
+		right: 10vw;
 	}
 	.logoMark .circle {
 		position: absolute;
 		/* top: -16vw ;
         right: -14vw; */
-		top: min(-16vw, -164.6px);
-   		right: min(-14vw, -143px);
+		top: max(-16vw, -224.6px);
+        right: max(-14vw, -243px);
 		z-index: -1;
 		width: min(46.2890625vw, 580px);
 		height: min(46.2890625vw, 580px);
@@ -561,31 +669,29 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	}
 	.logoMark img {
 		display: block;
-		width: var(--3-column);
-		height: var(--3-column);
-		margin-left: auto;
+		width: var(--hero-4-column);
+		height: var(--hero-4-column);
 	}
 
 	.showDateTime{
-		position: relative;
-		margin-top: 10vw;
+		position: absolute;
+		bottom: 10vh;
+		left: 15vw;
+		/* margin-top: 10vw; */
 		/* margin-bottom: 27vw; */
-		margin-bottom: min(50vw, 408px);
-		width: var(--4-column);
+		/* margin-bottom: min(50vw, 408px); */
+		width: var(--hero-5-column);
 		display: flex;
 		align-items: center;
 		justify-content: center;
-	
 	}
-
 	.showDateTime .circle {
 		position: absolute;
 		right: -3.6vw;
 		/* top: min(-14vw, -201px);
 		right: min(43vw, 558.133px); */
-		width: min(var(--6-column), 592px);
-		height: min(var(--6-column), 592px);
-
+		width: min(var(--hero-8-column), 592px);
+		height: min(var(--hero-8-column), 592px);
 		background-color: var(--sunset);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
@@ -593,32 +699,72 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	}
 	.showDateTime h4{
 		display: block;
-		width: var(--4-column);
-		font-size: min(2vw, 25px);
+		width: var(--hero-5-column);
+		font-size: min(1.6vw, 25px);
+	}
+	
+
+
+/* -----button styles---------- */
+	.buttonContainer{
+		position: absolute;
+		right: var(--hero-3-column);
+		bottom: 10vh;
+		z-index: 1;	
 	}
 
-	.buttonHolder{
-		position: absolute;
-		left: 68vw;
-    	top: 50vw;
-		width: var(--3-column);
-		background-color: #f15f3b;
-		height: var(--2-column);
+	.buttonholder{
+		height: var(--hero-2-column);
+		width: var(--hero-3-column);
+		display: flex;
+		position: relative;
+		align-items: center;
+		margin-left: auto;
 	}
+	.buttonCircle{
+		position: absolute;
+		background-color: var(--sunset);
+		border-radius: 50%;
+		width: var(--hero-2-column);
+		height: var(--hero-2-column);
+		mix-blend-mode: multiply;
+		transition: transform 300ms ease-out;
+		border: 2px solid var(--twilight);
+ 		mix-blend-mode: multiply;
+	}
+	.hovered {
+		transform: translate(calc(var(--hero-2-column)/2));
+		transition: transform 300ms ease-out;
+	}
+	.buttonCircle:nth-of-type(1){
+		background-color: var(--sky-blue);
+		left: calc(var(--hero-3-column) / 2);
+		width: calc(var(--hero-3-column) / 2);
+		height: calc(var(--hero-3-column) / 2);
+	}
+	.hovered:nth-of-type(1){
+		transform: translate(calc(var(--hero-1-column) / -2));
+	}
+
+	
+	
+
+
+
 
 /* -----about styles---------- */
 	.about{
-		/* margin-bottom: 25vw; */
-		margin-bottom: min(25vw, 375px);
+		position: relative;
+		width: 100vw;
+		height: 100vh;
 
 	}
 
 
 	.aboutHeading{
-		position: relative;
-		/* margin-bottom: 15vw; */
-		margin-bottom: min(15vw, 225px);
-		
+		position: absolute;
+		top: 0;
+		left: var(--4-column);
 		width: var(--4-column);
 		display: flex;
 		align-items: center;
@@ -627,11 +773,8 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	}
 	.aboutHeading .circle{
 		position: absolute;
-		left: -20vw;
-		left: max(-20vw, -261px);
 		
-		/* top: max(-20vw, -300px);
-		left: max(-17vw, -225px); */
+		left: max(-20vw, -261px);
 		width: min(var(--8-column), 700px);
 		height: min(var(--8-column), 700px);
 		background-color: var(--sky-blue);
@@ -642,29 +785,21 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	.aboutHeading h3{
 		display: block;
 		width: var(--4-column);
-		/* font-size: 10vw; */
 		font-size: min(3vw, 36px);
-
-
 	}
 
 	.aboutText{
-		position: relative;
-		margin-left: auto;
-		width: var(--5-column);
+		position: absolute;
+		right: var(--hero-3-column);
+		bottom: 0;
+		width: var(--hero-5-column);
 		display: flex;
 		align-items: center;
 		justify-content: center;
-
-
 	}
 	.aboutText .circle{
 		position: absolute;
-		/* top: min(-20vw, -300px);
-		right: min(-17vw, -225.6px); */
 		z-index: -1;
-		/* width: var(--10-column);
-		height: var(--10-column); */
 		width: min(var(--10-column), 1000px);
 		height: min(var(--10-column), 1000px);
 		background-color: var(--golden-hour);
@@ -673,10 +808,18 @@ footer h1, footer h2, footer h3, footer h4, footer p{
  		mix-blend-mode: multiply;
 	}
 	.aboutText p {
-		/* margin-left: var(--5-column); */
-		width: var(--5-column);
+		display: block;
+		width: var(--hero-5-column);
 		font-size: 1.5vw;
 		font-size: min(1.5vw, 22px);
+		margin-bottom: 2vw;
+	}
+	.aboutText p:nth-of-type(2){
+		margin-left: var(--hero-1-column);
+
+	}
+
+	.aboutText p span {
 	}
 
 	
