@@ -669,66 +669,70 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	
 
-
-
-	
-
-
-
-
-	/* -----about styles---------- */
+/* -----about styles---------- */
 	.about{
+		position: relative;
+		width: 100vw;
+		height: 100vh;
 	}
+
 	.aboutHeading{
-		margin-bottom: 15vw;
+		position: absolute;
+		top: 0;
+		left: var(--2-column);
+		width: var(--4-column);
 		display: flex;
-		width: var(--3-column);
 		align-items: center;
 		justify-content: center;
-		margin-bottom: 40vw;
-	}
-	.aboutHeading h3{
-		display: block;
-		width: var(--3-column);
-		font-size: 8vw;
+
 	}
 	.aboutHeading .circle{
 		position: absolute;
-		left: -20vw;
-		width: 100vw;
-		height: 100vw;
+		
+		left: max(-20vw, -261px);
+		width: min(var(--8-column), 700px);
+		height: min(var(--8-column), 700px);
 		background-color: var(--sky-blue);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
  		mix-blend-mode: multiply;
 	}
-
-	.about{
-		margin-bottom: 50vw;
+	.aboutHeading h3{
+		display: block;
+		width: var(--4-column);
+		font-size: min(3vw, 36px);
 	}
 
-
 	.aboutText{
-		position: relative;
-		margin-left: auto;
+		position: absolute;
+		right: var(--hero-4-column);
+		bottom: 0;
+		width: var(--hero-5-column);
 		display: flex;
 		align-items: center;
 		justify-content: center;
 	}
 	.aboutText .circle{
-		width: 140vw;
-		height: 140vw;
 		position: absolute;
-		background-color: var(--sunset);
+		z-index: -1;
+		width: min(var(--10-column), 1000px);
+		height: min(var(--10-column), 1000px);
+		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
-		mix-blend-mode: multiply;
+ 		mix-blend-mode: multiply;
 	}
 	.aboutText p {
-		width: var(--3-column);
-		font-size: 3.5vw;
-
+		display: block;
+		width: var(--hero-5-column);
+		font-size: 1.5vw;
+		font-size: min(1.5vw, 22px);
+		margin-bottom: 2vw;
 	}
+	.aboutText p:nth-of-type(2){
+		margin-left: var(--hero-1-column);
+	}
+
 	
 	
 
