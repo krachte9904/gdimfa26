@@ -7,7 +7,10 @@ $(document).ready(function() {
 	
 	
 	// FUNCTIONS
-	
+	$('.buttonContainer').hover(function() {
+		$('.buttonCircle').toggleClass('hovered');
+
+	})
 	
 	// INITIALIZATION
 	

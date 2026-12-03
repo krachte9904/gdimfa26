@@ -27,8 +27,15 @@
     font-display: swap;
 }
 
+html, body {
+	position: relative;
+	overflow-x: hidden;
+}
+
 body{
+	position: relative;
 	background-color: var(--cloud);
+	overflow-x: hidden;
 }
 
 .container{
@@ -601,6 +608,132 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		border-radius: calc(var(--1-column)/2);
 	}
 
+
+
+
+
+	/* -----hero styles---------- */
+
+	.hero {
+		padding-top: 6vw;
+		margin-bottom: 62vw;
+	}
+	.logoMark {
+		position: relative;
+		margin-bottom: 17vw;
+	}
+	.logoMark img {
+		display: block;
+		width: var(--2-column);
+		height: auto;
+		margin-left: auto;
+	}
+	.logoMark .circle {
+		position: absolute;
+		top: -36vw;
+        right: -54vw;
+		width: 200vw;
+		height: 200vw;
+		background-color: var(--golden-hour);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+ 		mix-blend-mode: multiply;
+	}
+
+	.showTitleHero{
+		width: var(--4-column);
+		margin-left: auto;
+		margin-right: auto;
+		margin-bottom: 17vw;
+	}
+	.showTitleHero h1{
+		display: block;
+		font-size: 29vw;
+		width: var(--4-column);
+	}
+	.showTitleHero h2 {
+		top: .5vw;
+		font-size: 9.5vw;
+		text-align: center;
+	}
+
+	.showDateTime{
+		width: var(--3-column);
+		display: flex;
+		margin-bottom: 5vw;
+	}
+	.showDateTime h4{
+		display: block;
+		width: var(--4-column);
+		font-size: 4vw;
+	}
+	
+
+
+
+	
+
+
+
+
+	/* -----about styles---------- */
+	.about{
+	}
+	.aboutHeading{
+		margin-bottom: 15vw;
+		display: flex;
+		width: var(--3-column);
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 40vw;
+	}
+	.aboutHeading h3{
+		display: block;
+		width: var(--3-column);
+		font-size: 8vw;
+	}
+	.aboutHeading .circle{
+		position: absolute;
+		left: -20vw;
+		width: 100vw;
+		height: 100vw;
+		background-color: var(--sky-blue);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+ 		mix-blend-mode: multiply;
+	}
+
+	.about{
+		margin-bottom: 50vw;
+	}
+
+
+	.aboutText{
+		position: relative;
+		margin-left: auto;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.aboutText .circle{
+		width: 140vw;
+		height: 140vw;
+		position: absolute;
+		background-color: var(--sunset);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+		mix-blend-mode: multiply;
+	}
+	.aboutText p {
+		width: var(--3-column);
+		font-size: 3.5vw;
+
+	}
+	
+	
+
+
+
 /* -----footer styles---------- */
 	footer{
 		padding-bottom: 2vw;
@@ -708,8 +841,22 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		--8-column: min(62.6953125vw, 802.5px);
 		--9-column: min(70.8984375vw, 907.5px);
 		--10-column: min(79.1015625vw, 1012.5px);
-
 		--1-gutter: min(2.9296875vw, 37.5px);
+
+		--hero-1-column: min(4.1015625vw, 52.5px);
+		--hero-2-column: min(10.25390625vw, 131.25px);
+		--hero-3-column: min(16.40625vw, 210px);
+		--hero-4-column: min(22.55859375vw, 288.75px);
+		--hero-5-column: min(28.7109375vw, 367.5px);
+		--hero-6-column: min(34.86328125vw, 446.25px);
+		--hero-7-column: min(41.015625vw, 525px);
+		--hero-8-column: min(47.16796875vw, 603.75px);
+		--hero-9-column: min(53.3203125vw, 682.5px);
+		--hero-10-column: min(59.47265625vw, 761.25px);
+		--hero-11-column: min(65.625vw, 840px);
+		--hero-12-column: min(71.77734375vw, 918.75px);
+
+		--hero-1-gutter: min(2.05078125vw, 26.25px);
 	}
 
 	h1{ /* ONLY FOR "COSM" */
@@ -734,19 +881,150 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 	
 	
-	#about h3{
-		width: var(--3-column);
+	/* .container{
+		background-color: aqua;
+	} */
+
+
+	/* -----hero styles---------- */
+
+	.hero{
+		height: 100vh;
 	}
 
-	#about p{
-		width: var(--5-column);
+	.showTitleHero{ 
+		position: absolute;
+		top: 20vh;
+		left: var(--hero-3-column);
+		width: var(--hero-12-column);
+		height: 22vw;
+	}
+	.showTitleHero h1{
+		display: block;
+		font-size: 14cqw;
+		font-size: min(14cqw, 190px);
+		margin-bottom: 1vw;
+		width: var(--hero-7-column);
+	}
+	.showTitleHero h2 span{
+		position: relative;
+		text-align: right;
+		right: 10%;
+		margin-bottom: 2vw;
+		display: block;
+		font-size: 3.9cqw;
+	}
+
+	.showTitleHero h2 span:nth-of-type(2){
+		right: 0%;
+	}
+
+	.logoMark {
+		position: absolute;
+		top: 0;
+		right: 10vw;
+	}
+	.logoMark .circle {
+		position: absolute;
+		top: max(-16vw, -224.6px);
+        right: max(-14vw, -243px);
+		z-index: -1;
+		width: min(80vw, 620px);
+		height: min(80vw, 620px);
+		background-color: var(--golden-hour);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+ 		mix-blend-mode: multiply;
+	}
+	.logoMark img {
+		display: block;
+		width: var(--hero-4-column);
+		height: var(--hero-4-column);
+	}
+
+	.showDateTime{
+		position: absolute;
+		bottom: 10vh;
+		left: 15vw;
+		/* margin-top: 10vw; */
+		/* margin-bottom: 27vw; */
+		/* margin-bottom: min(50vw, 408px); */
+		width: var(--hero-5-column);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.showDateTime .circle {
+		position: absolute;
+		right: -3.6vw;
+		/* top: min(-14vw, -201px);
+		right: min(43vw, 558.133px); */
+		width: min(var(--hero-8-column), 592px);
+		height: min(var(--hero-8-column), 592px);
+		background-color: var(--sunset);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+		mix-blend-mode: multiply;
+	}
+	.showDateTime h4{
+		display: block;
+		width: var(--hero-5-column);
+		font-size: min(1.6vw, 25px);
+	}
+	
+
+
+/* -----button styles---------- */
+	.buttonContainer{
+		position: absolute;
+		right: var(--hero-3-column);
+		bottom: 10vh;
+		z-index: 1;	
+	}
+
+	.buttonholder{
+		position: relative;
+		height: var(--hero-3-column);
+		width: var(--hero-3-column);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-left: auto;
+	}
+	.buttonholder img{
+		display: block;
+		width: 20%;
+		height: 20%;
+		background-color: #5d3044;
+	}
+	.buttonCircle{
+		position: absolute;
+		background-color: var(--sunset);
+		border-radius: 50%;
+		width: 70%;
+		height: 70%;
+		mix-blend-mode: multiply;
+		transition: transform 300ms ease-out;
+		border: 2px solid var(--twilight);
+	}
+	.buttonCircle:nth-of-type(1){
+		background-color: var(--sky-blue);
+		width: 60%;
+		height: 60%;
+	}
+	.hovered {
+		transform: translate(-20%);
+		transition: transform 300ms ease-out;
+	}	
+	.hovered:nth-of-type(1){
+		transform: translate(20%);
 	}
 
 
 	/* -----hero styles---------- */
 
 	.hero{
-		height: 100dvh;
+		height: 100vh;
 	}
 
 	.showTitleHero{
@@ -757,73 +1035,45 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	.showTitleHero h1{
 		display: block;
-		font-size: 14vw;
-		width: var(--6-column);
-	}
-	.showTitleHero h2 span{
-		position: relative;
 		width: var(--4-column);
-		left: 30vw;
-		top: .5vw;
-		display: block;
-		font-size: 5vw;
-	}
-	.showTitleHero h2 span:nth-of-type(2){
-		position: relative;
-		left: 44vw;
-		top: 2vw;
+		font-size: min(3vw, 36px);
 	}
 
-	.logoMark {
+	.aboutText{
 		position: absolute;
-		top: -13vw;
-    	left: 66vw;
-		width: var(--6-column);
-		height: var(--6-column);
+		right: var(--hero-4-column);
+		bottom: 0;
+		width: var(--hero-5-column);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.aboutText .circle{
+		position: absolute;
+		z-index: -1;
+		width: min(var(--10-column), 1000px);
+		height: min(var(--10-column), 1000px);
 		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
-		display: flex;
-		justify-content: center;
-		align-items: center;
+ 		mix-blend-mode: multiply;
 	}
-	
-	.logoMark img {
-		width: var(--3-column);
-		height: var(--3-column);
-		align-items: center;
-	}
-
-	.showDateTime{
-		width: var(--6-column);
-		height: var(--6-column);
-		background-color: var(--sunset);
-		border-radius: 50%;
-		border: 2px solid var(--twilight);
-		display: flex;
-		justify-content: center;
-		align-items: center;
-	}
-
-/* -----about styles---------- */
-	.aboutHeading{
-		position: absolute;
-		left: -10vw;
-		top: -10vw;
-		width: var(--8-column);
-		height: var(--8-column);
-		display: flex;
-		justify-content: center;
-		align-items: center;
-
-		background-color: var(--sky-blue);
-		border-radius: 50%;
-		border: 2px solid var(--twilight);
-	}
-	.aboutHeading h3{
+	.aboutText p {
 		display: block;
-		width: var(--4-column);
+		width: var(--hero-5-column);
+		font-size: 1.5vw;
+		font-size: min(1.5vw, 22px);
+		margin-bottom: 2vw;
 	}
+	.aboutText p:nth-of-type(2){
+		margin-left: var(--hero-1-column);
+
+	}
+
+	.aboutText p span {
+	}
+
+	
 
 
 
