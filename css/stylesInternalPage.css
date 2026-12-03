@@ -25,7 +25,13 @@
 body{
 	background-color: var(--twilight);
 	color: var(--cloud);
-	height: 200vh;
+	background-image: url(../images/papertexture.jpg),
+	url(../images/bg_circles.svg);
+	background-size: 400px 400px,
+	cover;
+	background-blend-mode: overlay;
+	background-repeat: repeat,
+	no-repeat;
 }
 
 
@@ -302,6 +308,10 @@ p{
 		padding-top: calc(84vw + 30px);
 	}
 
+	.designerPage{
+	margin-bottom: 40px;
+	}
+
 
 }
 
@@ -312,6 +322,10 @@ p{
 	.container{
 		/* width: 93.75%; */  /* ORIGINAL TABLET CONTAINER */
 		width: 95.5%; /* 978px of 1024px, scaled down to tablet */
+	}
+
+	.designerMockups{
+		margin-bottom: 40px;
 	}
 }
 
@@ -531,5 +545,9 @@ p{
 		background-size: cover;
 		background-position: center;
 		/*background-color: var(--cloud);*/
+	}
+
+	.designerMockups{
+		margin-bottom: 40px;
 	}
 }
