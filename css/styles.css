@@ -613,39 +613,29 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 		position: absolute;
 		top: 20vh;
 		left: var(--hero-3-column);
-		width: var(--hero-10-column);
+		width: var(--hero-12-column);
 		height: 22vw;
-
 	}
 	.showTitleHero h1{
 		display: block;
 		font-size: 14cqw;
 		font-size: min(14cqw, 190px);
-
-		/* font-size: 14vw; */
-		/* font-size: min(15vw, 153px); */
+		margin-bottom: 1vw;
 		width: var(--hero-7-column);
 	}
 	.showTitleHero h2 span{
+		position: relative;
 		text-align: right;
-		position: absolute;
-		width: var(--hero-4-column);
-		/* margin-right: var(--hero-2-column);
-		margin-left: auto; */
-		bottom: 5vw;
-		right: var(--hero-2-column);
-
-		margin-bottom: 1vw;
+		right: 10%;
+		margin-bottom: 2vw;
 		display: block;
 		font-size: 3.9cqw;
-		/* font-size: 4.3vw; */
-		/* font-size: min(4.5vw, 50px); */
 	}
 
 	.showTitleHero h2 span:nth-of-type(2){
-		right: 0vw;
-		bottom: 0vw;
+		right: 0%;
 	}
+
 	.logoMark {
 		position: absolute;
 		top: 0;
@@ -653,15 +643,11 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	}
 	.logoMark .circle {
 		position: absolute;
-		/* top: -16vw ;
-        right: -14vw; */
 		top: max(-16vw, -224.6px);
         right: max(-14vw, -243px);
 		z-index: -1;
-		width: min(46.2890625vw, 580px);
-		height: min(46.2890625vw, 580px);
-		/* width: 46.2890625vw;
-		height: 46.2890625vw; */
+		width: min(80vw, 620px);
+		height: min(80vw, 620px);
 		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
@@ -714,36 +700,41 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	}
 
 	.buttonholder{
-		height: var(--hero-2-column);
+		position: relative;
+		height: var(--hero-3-column);
 		width: var(--hero-3-column);
 		display: flex;
-		position: relative;
 		align-items: center;
+		justify-content: center;
 		margin-left: auto;
+	}
+	.buttonholder img{
+		display: block;
+		width: 20%;
+		height: 20%;
+		background-color: #5d3044;
 	}
 	.buttonCircle{
 		position: absolute;
 		background-color: var(--sunset);
 		border-radius: 50%;
-		width: var(--hero-2-column);
-		height: var(--hero-2-column);
+		width: 70%;
+		height: 70%;
 		mix-blend-mode: multiply;
 		transition: transform 300ms ease-out;
 		border: 2px solid var(--twilight);
- 		mix-blend-mode: multiply;
-	}
-	.hovered {
-		transform: translate(calc(var(--hero-2-column)/2));
-		transition: transform 300ms ease-out;
 	}
 	.buttonCircle:nth-of-type(1){
 		background-color: var(--sky-blue);
-		left: calc(var(--hero-3-column) / 2);
-		width: calc(var(--hero-3-column) / 2);
-		height: calc(var(--hero-3-column) / 2);
+		width: 60%;
+		height: 60%;
 	}
+	.hovered {
+		transform: translate(-20%);
+		transition: transform 300ms ease-out;
+	}	
 	.hovered:nth-of-type(1){
-		transform: translate(calc(var(--hero-1-column) / -2));
+		transform: translate(20%);
 	}
 
 	
@@ -764,7 +755,7 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 	.aboutHeading{
 		position: absolute;
 		top: 0;
-		left: var(--4-column);
+		left: var(--2-column);
 		width: var(--4-column);
 		display: flex;
 		align-items: center;
@@ -790,7 +781,7 @@ footer h1, footer h2, footer h3, footer h4, footer p{
 
 	.aboutText{
 		position: absolute;
-		right: var(--hero-3-column);
+		right: var(--hero-4-column);
 		bottom: 0;
 		width: var(--hero-5-column);
 		display: flex;
