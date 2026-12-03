@@ -612,69 +612,157 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 
 
-	/* -----hero styles---------- */
+		/* -----hero styles---------- */
 
 	.hero {
-		padding-top: 6vw;
-		margin-bottom: 62vw;
-	}
-	.logoMark {
 		position: relative;
-		margin-bottom: 17vw;
+		height: 100vh;
+		width: 100vw;
+		margin-bottom: 20vw;
 	}
-	.logoMark img {
+
+	.showTitleHero{ 
+		position: absolute;
+		top: 20vh;
+		left: var(--hero-3-column);
+		width: var(--hero-12-column);
+		height: 22vw;
+	}
+	.showTitleHero h1{
 		display: block;
-		width: var(--2-column);
-		height: auto;
-		margin-left: auto;
+		font-size: 14cqw;
+		font-size: min(14cqw, 190px);
+		margin-bottom: 1vw;
+		width: var(--hero-7-column);
+	}
+	.showTitleHero h2 span{
+		position: relative;
+		text-align: right;
+		right: 10%;
+		margin-bottom: 2vw;
+		display: block;
+		font-size: 3.9cqw;
+	}
+
+	.showTitleHero h2 span:nth-of-type(2){
+		right: 0%;
+	}
+
+	.logoMark {
+		position: absolute;
+		top: 0;
+		right: 10vw;
 	}
 	.logoMark .circle {
 		position: absolute;
-		top: -36vw;
-        right: -54vw;
-		width: 200vw;
-		height: 200vw;
+		top: max(-16vw, -224.6px);
+        right: max(-14vw, -243px);
+		z-index: -1;
+		width: min(80vw, 620px);
+		height: min(80vw, 620px);
 		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
  		mix-blend-mode: multiply;
 	}
-
-	.showTitleHero{
-		width: var(--4-column);
-		margin-left: auto;
-		margin-right: auto;
-		margin-bottom: 17vw;
-	}
-	.showTitleHero h1{
+	.logoMark img {
 		display: block;
-		font-size: 29vw;
-		width: var(--4-column);
-	}
-	.showTitleHero h2 {
-		top: .5vw;
-		font-size: 9.5vw;
-		text-align: center;
+		width: var(--hero-4-column);
+		height: var(--hero-4-column);
 	}
 
 	.showDateTime{
-		width: var(--3-column);
+		position: absolute;
+		bottom: 10vh;
+		left: 15vw;
+		/* margin-top: 10vw; */
+		/* margin-bottom: 27vw; */
+		/* margin-bottom: min(50vw, 408px); */
+		width: var(--hero-5-column);
 		display: flex;
-		margin-bottom: 5vw;
+		align-items: center;
+		justify-content: center;
+	}
+	.showDateTime .circle {
+		position: absolute;
+		right: -3.6vw;
+		/* top: min(-14vw, -201px);
+		right: min(43vw, 558.133px); */
+		width: min(var(--hero-8-column), 592px);
+		height: min(var(--hero-8-column), 592px);
+		background-color: var(--sunset);
+		border-radius: 50%;
+		border: 2px solid var(--twilight);
+		mix-blend-mode: multiply;
 	}
 	.showDateTime h4{
 		display: block;
-		width: var(--4-column);
-		font-size: 4vw;
+		width: var(--hero-5-column);
+		font-size: min(1.6vw, 25px);
 	}
 	
+
+
+/* -----button styles---------- */
+	.buttonContainer{
+		position: absolute;
+		right: var(--hero-3-column);
+		bottom: 10vh;
+		z-index: 1;	
+	}
+
+	.buttonholder{
+		position: relative;
+		height: var(--hero-3-column);
+		width: var(--hero-3-column);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-left: auto;
+	}
+	.buttonholder img{
+		display: block;
+		width: 20%;
+		height: 20%;
+		background-color: #5d3044;
+	}
+	.buttonCircle{
+		position: absolute;
+		background-color: var(--sunset);
+		border-radius: 50%;
+		width: 70%;
+		height: 70%;
+		mix-blend-mode: multiply;
+		transition: transform 300ms ease-out;
+		border: 2px solid var(--twilight);
+	}
+	.buttonCircle:nth-of-type(1){
+		background-color: var(--sky-blue);
+		width: 60%;
+		height: 60%;
+	}
+	.hovered {
+		transform: translate(-20%);
+		transition: transform 300ms ease-out;
+	}	
+	.hovered:nth-of-type(1){
+		transform: translate(20%);
+	}
+
+	
+	
+
+
+
 
 /* -----about styles---------- */
 	.about{
 		position: relative;
 		width: 100vw;
 		height: 100vh;
+
 	}
+
 
 	.aboutHeading{
 		position: absolute;
@@ -731,9 +819,8 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	.aboutText p:nth-of-type(2){
 		margin-left: var(--hero-1-column);
-	}
 
-	
+	}
 	
 
 
