@@ -65,6 +65,16 @@ fetch("data/designers.json")
             document.getElementById("portrait").style.backgroundPosition = designer.imgPos[0];
             document.getElementById("portrait").style.backgroundSize = designer.imgPos[1];
 
+			if (index % 4 === 0) {
+				document.getElementById("designerPortrait").style.backgroundColor = #ecd4b3; // SAND
+			} else if ((index - 1) % 4 === 0) {
+				document.getElementById("designerPortrait").style.backgroundColor = #b8cfde; // SKY BLUE
+			} else if ((index - 2) % 4 === 0) {
+				document.getElementById("designerPortrait").style.backgroundColor = #f1a044; // GOLDEN HOUR
+			} else if ((index - 3) % 4 === 0) {
+				document.getElementById("designerPortrait").style.backgroundColor = #f15f3b; // SUNSET
+			}
+
             document.getElementById("designerName").textContent = designer.name;
 
             document.getElementById("picOne").style.backgroundImage =
