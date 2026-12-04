@@ -25,7 +25,13 @@
 body{
 	background-color: var(--twilight);
 	color: var(--cloud);
-	height: 200vh;
+	background-image: url(../images/papertexture.jpg),
+	url(../images/bg_circles.svg);
+	background-size: 400px 400px,
+	cover;
+	background-blend-mode: overlay;
+	background-repeat: repeat,
+	no-repeat;
 }
 
 
