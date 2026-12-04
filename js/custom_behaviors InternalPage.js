@@ -61,7 +61,9 @@ fetch("data/designers.json")
         if (designer) {
 
             // Insert designer information
-            document.getElementById("designerPortrait").src = designer.portrait;
+            document.getElementById("portrait").style.backgroundImage = `url(images/${designer.portrait})`;
+            document.getElementById("portrait").style.backgroundPosition = designer.imgPos[0];
+            document.getElementById("portrait").style.backgroundSize = designer.imgPos[1];
 
             document.getElementById("designerName").textContent = designer.name;
 
@@ -89,11 +91,18 @@ fetch("data/designers.json")
 
             document.getElementById("designerProject").textContent = designer.project;
 
-            document.getElementById("designerWebsite").href = designer.website;
+            if (designer.link[0] === "linkedIn") {
+                $("#designerLink").addClass("linkedIn");
+            }
+            if (designer.link[0] === "instagram") {
+                $("#designerLink").addClass("instagram");
+            }
+            if (designer.link[0] === "website") {
+                $("#designerLink").addClass("website");
+            }
 
-            document.getElementById("designerInstagram").href = designer.instagram;
-
-            document.getElementById("designerLinkedin").href = designer.linkedin;
+            document.getElementById("designerLink").href = designer.link[1];
+    
 
         } else {
             document.querySelector(".designerPage").textContent = "Designer not found.";
