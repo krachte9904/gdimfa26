@@ -108,6 +108,66 @@ p{
 
 
 
+/* DESIGNER PORTRAITS */
+
+.designerPortrait{
+	position: relative;
+	width: 100px;
+	height: 100px;
+	background-color: var(--sunset);
+	border-radius: 50px;
+	border: 1px solid var(--sand);
+	box-sizing: border-box;
+	/*background: url("../images/bleske.webp") -10% 0%/104% no-repeat;*/
+}
+
+#portrait{
+	overflow: visible;
+	position: absolute;
+	inset: 0;
+	top: -20%;
+	left: 0;
+	height: 120%;
+	background-repeat: no-repeat;
+	/*background-color: rgba(0, 0, 0, .2);*/
+	-webkit-clip-path: inset(0 round 50px);
+	clip-path: inset(0 round 50px);
+}
+
+.designerImg{
+	overflow: visible;
+	position: absolute;
+	inset: 0;
+	top: -15%;
+	left: 0;
+	height: 115%;
+	-webkit-clip-path: inset(0 round calc(var(--3-column)/2));
+	clip-path: inset(0 round calc(var(--3-column)/2));
+}
+
+
+
+.website{
+	background-image: url(../images/websiteIcon.svg);
+}
+.website:hover{
+	background-color: var(--sunset);
+}
+
+.linkedIn{
+	background-image: url(../images/linkedInLogo.svg);
+}
+.linkedIn:hover{
+	background-color: var(--sunset);
+}
+
+.instagram{
+	background-image: url(../images/instagramLogo.svg);
+}
+.instagram:hover{
+	background-color: var(--sunset);
+}
+
 
 /* MOBILE STYLES ////////////////////////////////////////////////////////////////////////////////////////////////*/
 @media only screen and (max-width: 767px){
@@ -217,12 +277,6 @@ p{
 		transition: 250ms;
 	}
 
-	.designerPortrait{
-		width: 100px;
-		height: 100px;
-		background-color: #ccc;
-	}
-
 	.content{
 		/*display: flex;*/
 		padding-top: 100px;
@@ -239,17 +293,16 @@ p{
 		line-height: 30px;
 	}
 
-	#designerWebsite{
+	/* #designerWebsite{
 		display: none;
 		background-image: url(../images/websiteIcon.svg);
 	}
 
 	#designerWebsite:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
-	#designerInstagram{
-		display: none;
+	/* #designerInstagram{
 		background-image: url(../images/instagramLogo.svg);
 	}
 
@@ -263,7 +316,7 @@ p{
 
 	#designerLinkedin:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
 	.profileLinks a{
 		text-decoration: none;
@@ -278,6 +331,7 @@ p{
 		order: 1; 
 		border-radius: 50%;
 	}
+
   	.profileDetails {
   		order: 3;
   		/*background-color: #ccc;*/
@@ -308,10 +362,6 @@ p{
 		padding-top: calc(84vw + 30px);
 	}
 
-	.designerPage{
-	margin-bottom: 40px;
-	}
-
 
 }
 
@@ -322,10 +372,6 @@ p{
 	.container{
 		/* width: 93.75%; */  /* ORIGINAL TABLET CONTAINER */
 		width: 95.5%; /* 978px of 1024px, scaled down to tablet */
-	}
-
-	.designerMockups{
-		margin-bottom: 40px;
 	}
 }
 
@@ -466,17 +512,11 @@ p{
 		display: flex;
 	}
 
-	.designerPortrait{
-		width: 100px;
-		height: 100px;
-		background-color: #ccc;
-	}
-
 	#designerName{
 		line-height: 30px;
 	}
 
-	#designerWebsite{
+	/* #designerWebsite{
 		background-image: url(../images/websiteIcon.svg);
 	}
 
@@ -498,7 +538,7 @@ p{
 
 	#designerLinkedin:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
 	.profileLinks a{
 		text-decoration: none;
@@ -517,10 +557,6 @@ p{
 		height: 100%;
 	}
 
-	#designerProject{
-		/*background-color: #999;*/
-
-	}
 
 	.designerPage{
 		width: 50%;
@@ -545,9 +581,5 @@ p{
 		background-size: cover;
 		background-position: center;
 		/*background-color: var(--cloud);*/
-	}
-
-	.designerMockups{
-		margin-bottom: 40px;
 	}
 }

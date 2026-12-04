@@ -1,8 +1,9 @@
 {
     "0": {
         "portrait": "bleske.webp",
+        "imgPos": ["30% 0%", "140%"],
         "name": "Svea Bleske",
-        "bio": "Bio sample.",
+        "bio": "I've found that as I've worked my way through college, communication has become one of my core values - both as a designer and a person. Asking questions, gaining understanding, and working and refining and working again will get you wherever you want to go. As someone who's also in a long distance relationship, I have learned some of these lessons the hard way, but that's life. I'm so grateful for what my girlfriend has taught me, and have held closely onto our love for each other as I've worked on En Nous. I hope this project not only shows my passion for communication and understanding others, but also my love for print design and using analog materials.",
         "project": "En Nous is a deck of thoughtful prompt cards meant to help initiate intimate conversations for college students in long distance relationships. Prompts are split into four different categories - emotional, physical, mental, and spiritual - with some cards also containing musical elements.",
         "brand": "En Nous",
         "mockups": [
@@ -10,15 +11,14 @@
             "bleske_mockup2.webp",
             "bleske_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "https://google.com",
-        "linkedin": "https://apple.com"
+        "link": ["website", "https://www.behance.net/sveableske"]
     },
 
     "1": {
         "portrait": "cerny.webp",
+        "imgPos": ["47% 0%", "155%"],
         "name": "Theodore Cerny",
-        "bio": "",
+        "bio": "Thanks to my mom’s care and the pride she took in keeping our home spotless, I grew up absorbing cleaning habits that I always assumed were second nature to everyone. It wasn’t until I moved out and lived with roommates from different backgrounds that I realized how grateful I am for what she taught me – and how overwhelming home maintenance can feel when you’re starting from scratch. Drawn to UX/UI design and creating intuitive, low-friction experiences, I wanted to translate that clarity into a stress-free starter kit that pairs foundational supplies with a clear visual guide. I want to design systems that take the guesswork out of the equation.",
         "project": "Base Edition is a direct-to-consumer brand that combines essential cleaning products with an intuitive visual guidebook. It takes the guesswork out of household chores by packing fundamental supplies and straightforward instructions into a comprehensive starter kit, helping young adults build lasting cleaning habits.",
         "brand": "Base Edition",
         "mockups": [
@@ -26,15 +26,14 @@
             "cerny_mockup2.webp",
             "cerny_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "https://example.com",
-        "linkedin": "https://example.com"
+        "link": ["linkedIn", "https://www.linkedin.com/in/theodore-c-95b785252"]
     },
 
     "2": {
         "portrait": "cunningham.webp",
+        "imgPos": ["5% 0%", "130%"],
         "name": "Peyton Cunningham",
-        "bio": "",
+        "bio": "I have always been someone who loves exploring new things, often jumping between hobbies and interests. While I used to worry that this lack of consistency wasn't a productive way to live, I recently discovered it’s actually a common trait among many ADHDers. Embracing this realization inspired my senior project, 'The Fandian.' Because of my desire for exploring different interests, I love incorporating mixed media and diverse styles into my work. In this project specifically, I revisited some of my past interests by blending 3D and interior design into my graphic design work. After graduation, I plan to carry this multidisciplinary approach into event planning, where I can combine large-scale experiences with my passion for printed event design and other artistic mediums.",
         "project": "Cycling through ADHD hyper fixations usually leaves behind a closet full of expensive, barely-used supplies and a not so healthy dose of buyer's remorse. The Fandian is built to bridge this gap by creating an exploratory third space designed for the ADHD community and other hobby-hopping adults to test out new interests and swap out abandoned interests with one another. By turning unused materials into shared resources, it builds a guilt-free, budget-friendly community where curiosity doesn't come with a costly price tag.",
         "brand": "The Fandian",
         "mockups": [
@@ -42,15 +41,14 @@
             "cunningham_mockup2.webp",
             "cunningham_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/peyton-cunningham-410981255"]
     },
 
     "3": {
         "portrait": "evans.webp",
+        "imgPos": ["10% 0%", "135%"],
         "name": "Camilla Evans",
-        "bio": "",
+        "bio": "For me, design is about helping people. At its core, my work is based on understanding the people I am designing for and finding ways to make their experiences better. I find purpose in the opportunity to create something meaningful, something that can make a difference in someone's life, no matter how big or small. I work to bring this point of view into every project I take on. This is the COSM that I design in.",
         "project": "Ampara is a reproductive-health advocacy and education platform designed to help women better understand their health and navigate the healthcare system. Through accessible education, provider-finding resources, and appointment preparation, Ampara provides guidance and support throughout the healthcare journey.",
         "brand": "AMPARA",
         "mockups": [
@@ -58,15 +56,14 @@
             "evans_mockup2.webp",
             "evans_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/camilla-evans/"]
     },
 
     "4": {
         "portrait": "hecksel.webp",
+        "imgPos": ["30% 0%", "148%"],
         "name": "Tyler Hecksel",
-        "bio": "",
+        "bio": "As someone who enjoys many different aspects of design and the arts, I love to combine my skills as a graphic designer with my passion for performing arts. Exploring the different expressions of my creativity helps me look at different situations with a unique perspective and provide creative solutions. I've loved my experiences in theatre, especially here at UW-Stout, so I wanted to create something that goes in line with that and reaches out to like-minded people. I firmly believe that theatre is for everyone, but I've heard about the struggles that people have faced trying to immerse themselves in it from both on and off stage. That's why I wanted to make that the forefront of my project and help spread the message to anyone willing to listen through the solutions I've created over the course of this semester.",
         "project": "Those who deal with disabilities are five times more likely to experience mental distress than those without. Melpô-Thállian Theatre Company makes it a central focus to provide everyone a space for representation, connection and accomidations that help ease the feelings of stress and isolation that commonly plague people with disabilities. The goal of the fundraiser is to raise enough money to construct a modern theatre space that accomidates everyone from those on the stage to those in the booth to those in the audience.",
         "brand": "Melpô-Thállian Theatre Company",
         "mockups": [
@@ -74,15 +71,14 @@
             "hecksel_mockup2.webp",
             "hecksel_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/tyler-hecksel-391900453/"]
     },
 
     "5": {
         "portrait": "kawleski.webp",
+        "imgPos": ["15% 0%", "125%"],
         "name": "Noah Kawleski",
-        "bio": "",
+        "bio": "Although I have been surrounded by neurodiversity my entire life, I only began recognizing its significance a few months ago, when a friend shared how transformative group counseling had been for their mental health. As a design student, I believe that conversation planted the seed for what would become the foundation of my senior project. Throughout my studies, I learned that I am most drawn to advertising design and printed media. As I began my senior project, however, I developed a stronger interest in user experience design. By blending physical and digital media with a meaningful topic, I aim to showcase the breadth of my work while creating something unique with the potential to be genuinely beneficial to others.",
         "project": "The Neurodiversity Coalition, or NDC, is focused on helping neurodivergent college students socialize and succeed together. Through our national organization, we partner with college campuses to host events, programs, and clubs.",
         "brand": "Neurodiversity Coalition",
         "mockups": [
@@ -90,15 +86,14 @@
             "kawleski_mockup2.webp",
             "kawleski_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["instagram", "https://www.instagram.com/noahk_design/"]
     },
 
     "6": {
         "portrait": "kracht.webp",
+        "imgPos": ["70% 0%", "130%"],
         "name": "Emma Kracht",
-        "bio": "",
+        "bio": "My own experiences with the impact that supportive individuals can have on personal growth have strengthened my appreciation for connection, kindness, and the influence we have on one another. Those experiences inspired me to create Altrunity, a project centered around bringing youth and professionals together through mentorship and creating opportunities for both to grow. I wanted to explore how design could extend beyond visuals to address a relevant need and encourage positive change within a community. To me, meaningful design communicates ideas that resonate with people and leave a lasting impact. After graduation, I hope to carry this perspective into my future work, creating designs that not only serve a purpose, but give people something meaningful to take away.",
         "project": "Altrunity is a mentorship program that connects high school students with local professionals to develop both career and life skills, build confidence, and foster individual growth. Through an encouraging campaign, designated community space, and annual award ceremony, the program creates opportunities for connection as well the recognition of the positive impact we can have on each other when we offer our time and effort.",
         "brand": "Altrunity",
         "mockups": [
@@ -106,15 +101,14 @@
             "kracht_mockup2.webp",
             "kracht_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/emma-kracht-a2a041321/"]
     },
 
     "7": {
         "portrait": "laube.webp",
+        "imgPos": ["70% 0%", "130%"],
         "name": "Brooklyn Laube",
-        "bio": "",
+        "bio": "Though I really enjoy graphic design, my love for making began with fine arts and textile crafts. In my free time, I spend much of it exploring hobbies such as painting and embroidery. When I first started learning these skills, I faced challenges figuring out what tools, materials, and resources I needed to be successful. This experience inspired me to design an app that brings everything you need to learn textile crafts together in one place. In my design work, I enjoy combining digital and traditional media, such as creating digital artwork inspired by hands-on projects. I believe meaningful design incorporates personal elements that make each creation unique to its creator.",
         "project": "Tekni is an app designed to make learning textile crafts simple, accessible, and enjoyable. Tekni brings everything together in one place through short, easy-to-follow video lessons that guide users step by step as they build their skills. The goal is to help people spend less time searching for tutorials and more time creating.",
         "brand": "Tekní",
         "mockups": [
@@ -122,15 +116,14 @@
             "laube_mockup2.webp",
             "laube_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["instagram", "https://www.instagram.com/brooklyn_laube/"]
     },
 
     "8": {
         "portrait": "lueck.webp",
+        "imgPos": ["0% 0%", "135%"],
         "name": "Melody Lueck",
-        "bio": "",
+        "bio": "When I was in high school, I gradually lost interest in reading. I began to see it as something I was required to do for school rather than something I could enjoy doing. It wasn't until college that I rediscovered my love for reading, and I regret ever stopping. The stories I have experienced have inspired me and provided an escape from the stresses of everyday life. I want to help others discover that same inspiration and enjoyment through reading. Throughout my time at UW-Stout, I have always been passionate about making a positive difference in the lives of others. Using design as a tool to inspire and encourage others has become a meaningful outlet for pursuing that passion.",
         "project": "Reading rates among teenagers aged 13-17 have been dropping significantly in the past few years. What's Your Era? aims to raise them by making reading seem cool again to a younger audience. We are accomplishing this through a campaign that includes social media, interactive experiences, and print materials.",
         "brand": "What's Your Era?",
         "mockups": [
@@ -138,15 +131,14 @@
             "lueck_mockup2.webp",
             "lueck_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/melody-lueck-73732a278/"]
     },
 
     "9": {
         "portrait": "mckinley.webp",
+        "imgPos": ["50% 0%", "130%"],
         "name": "Erin McKinley",
-        "bio": "",
+        "bio": "This summer my grandmother was moved into memory care, and as I saw the emotional toll that process has on those involved, especially on my mother, I decided I wanted to focus my project on this area of need. Support can come in so many ways, and designing for dignity and comfort, to encourage self-care and connection was what I found to be most vital in these moments within my family. Bringing the true human experience into design is what I love, by incorporating handmade meaningful illustrations, creating designs that bring people together to connect deeply, and by telling the real stories that we share. After graduation, I plan to continue to explore illustration within design, and how storytelling is told by all aspects of design.",
         "project": "Caregivers of memory care patients deal with some of the highest rates of depression, anxiety, and burnout in the medical industry.   Reminere is a company created to support caregivers taking care of their aging loved ones in memory care.  Reminere assists and encourages the caregiver through support boxes, conversation cards, and an online companion tool.",
         "brand": "Reminere",
         "mockups": [
@@ -154,15 +146,14 @@
             "mckinley_mockup2.webp",
             "mckinley_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["website", "https://mckinleye3494.myportfolio.com/"]
     },
 
     "10": {
         "portrait": "millis.webp",
+        "imgPos": ["30% 0%", "155%"],
         "name": "Emerson Millis",
-        "bio": "",
+        "bio": "When I first came to UW-Stout in 2018, I expected to be graduating in 2021 with a bachelor's in computer science. Evidently, that did not happen. Instead, I've spent the past eight years completing two minors (Art History, and Print Media Management) and every entry-level art studio the university will let me get my hands on. Group studio classes like this are what motivate me, and the sense of community in them is unattainable in online classes and independent study. Staying in school so long has played a key role in identifying who I am as a person, and when choosing my project, I wanted to build around an idea for people like myself who find their meaning in learning and are more driven by the process than the product.",
         "project": "Inspired by the field of experimental archeology, each issue of Magpie magazine presents readers with reproducible DIY projects from the past alongside their historical contexts. Unlike what would be typically expected in a project of this type, mine focuses not on the publication itself, but rather on overcoming the challenges of advertising print media in the digital age.",
         "brand": "Magpie",
         "mockups": [
@@ -170,13 +161,12 @@
             "millis_mockup2.webp",
             "millis_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/emersonmillis"]
     },
 
     "11": {
         "portrait": "schulte.webp",
+        "imgPos": ["60% 0%", "124%"],
         "name": "Grace Schulte",
         "bio": "",
         "project": "Workfolk is a civic nonprofit organization focused on uniting the people of Wisconsin under one common goal: better policies for working people.",
@@ -186,15 +176,14 @@
             "schulte_mockup2.webp",
             "schulte_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["website", "https://www.instagram.com/"]
     },
 
     "12": {
         "portrait": "siegworth.webp",
+        "imgPos": ["60% 0%", "130%"],
         "name": "Millie Siegworth",
-        "bio": "",
+        "bio": "Growing up, I never really had an outlet to talk to people around sensitive topics surrounding myself. I've always been someone who struggles to talk about the difficult things in life about myself. Going through college, I was able to meet people and talk about the complex ideas I had about my own identity. This lit up my world and allowed me to come out. My project is all about sharing those feelings with people online. I'd like to continue to use interaction design in my professional life to problem-solve within the workplace and learn new technologies.",
         "project": "Fabula is a nonprofit storytelling platform that allows anyone to share essays, articles, and poems about coming out, identity, and everyday queer life. There’s no literary gatekeeping, so every voice can be heard.",
         "brand": "Fabula",
         "mockups": [
@@ -202,15 +191,14 @@
             "siegworth_mockup2.webp",
             "siegworth_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["instagram", "https://www.instagram.com/imsomillie/"]
     },
 
     "13": {
         "portrait": "thao.webp",
+        "imgPos": ["48% 0%", "150%"],
         "name": "Evangeline Thao",
-        "bio": "",
+        "bio": "I was inspired by my interest in my local community and cultural celebrations in which I have found my own community in. Additionally, witnessing friends and myself struggle with acclimating from the college atmosphere to the real world where gaining recognition was much more complicated and often reliant on social media clicks and less on local community support. For most, it is easy to chose ease of access and availability through the internet over the humanity in the creation of art by viewing art in person, I hope to nurture a deeper social connection as creatives as the relationships of artist to viewer is just as valuable to art as the work itself.",
         "project": "Fruit Punch is a celebration of young, emerging artists in the Midwest with an all-in-one festival including performance, galleries, and markets and more. Our mission is to encourage young artists to keep creating.",
         "brand": "Fruit Punch",
         "mockups": [
@@ -218,15 +206,14 @@
             "thao_mockup2.webp",
             "thao_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["instagram", "https://www.instagram.com/evadotzip"]
     },
 
     "14": {
         "portrait": "wittmann.webp",
+        "imgPos": ["20% 0%", "150%"],
         "name": "Olivia Wittmann",
-        "bio": "",
+        "bio": "Vertex was born out of my passion for problem-solving. In school, math was one of my favorite subjects, and while it was satisfying to complete the problems myself, it was even more fulfilling to talk through the problems with friends, where we could help each other out and gain a better understanding together. I especially enjoyed being the one to explain concepts and help them make sense for others, and nowadays I feel the same satisfaction when I design. Laying out complex information in a creative and digestible way is one of my favorite things to do; if I can effectively communicate something helpful, educational, or enjoyable to at least one person other than me, I’m happy.",
         "project": "Vertex is a collaborative social network centered on fostering community within the college math experience. Students can instantly message peers in their field to discuss any current problems they’re working on, from calculating numbers to understanding abstract logic.",
         "brand": "Vertex",
         "mockups": [
@@ -234,15 +221,14 @@
             "wittmann_mockup2.webp",
             "wittmann_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["website", "https://wtmnlv.com/"]
     },
 
     "15": {
         "portrait": "woodhull.webp",
+        "imgPos": ["24% 0%", "140%"],
         "name": "Aliayah Woodhull",
-        "bio": "",
+        "bio": "Growing up, I was always singing or writing half-finished songs. There was never a moment when I wasn't thinking up a new melody, harmonizing to a song, or looking for ways to grow my skills as a singer and instrumentalist. This project became an opportunity to create a space for people like me who desire to develop their skills, with access to the resources, community, and encouragement to help them thrive. During my time at UW-Stout, I've always been drawn to print design and the hands-on process of bringing ideas to life. At the same time, I developed an interest in UX design because it allowed me to explore the interactive side of design and create engaging digital experiences. With this project, I was able to bring these interests together by applying my love of music, print design, and digital design to create a brand and advertising campaign with a purpose. Through my experiences, I've come to appreciate designing for people who genuinely care about the communities they serve. These are the people I hope to continue designing for in the future. To me, meaningful design is about more than creating something visually appealing; it's about understanding people, recognizing their needs, and creating something that can make a difference in their lives. After graduating, I hope to pursue opportunities in branding, print, and digital design, where I can continue exploring the relationship between creativity and communication. I hope to work with individuals, organizations, and businesses that value people and strive to make a positive difference in the lives of others.",
         "project": "Reveri is a creative community space designed primarily for artists to connect, create, and collaborate on new projects. This nonprofit's core mission is to serve as an accessible ecosystem where creators can build meaningful artistic partnerships in social standing.",
         "brand": "The Reveri",
         "mockups": [
@@ -250,9 +236,7 @@
             "woodhull_mockup2.webp",
             "woodhull_mockup3.webp"
         ],
-        "website": "https://example.com",
-        "instagram": "",
-        "linkedin": ""
+        "link": ["linkedIn", "https://www.linkedin.com/in/aliayah-parker"]
     }
 }
 
