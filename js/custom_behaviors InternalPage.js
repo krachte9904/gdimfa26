@@ -10,42 +10,29 @@ $(document).ready(function() {
     // console.log(designerID)
 	
 	// EVENT HANDLERS
-	$(".forth").on("click", function(event){
-        event.preventDefault();
+	$(".forth").on("click", function(event) {
+    event.preventDefault();
 
-        if (designerID < 15) {
-            designerID++;
-            console.log(designerID)
-        } else {}
+    if (designerID < 15) {
+        designerID++;
+        navigateDesigner();
+    }
+});
 
-        params.set("id", designerID);
+$(".back").on("click", function(event) {
+    event.preventDefault();
 
-        window.location.search = params.toString();
-
-        console.log(designerID)
-    })
-
-    $(".back").on("click", function(event){
-        event.preventDefault();
-
-        if (designerID > 0) {
-            designerID--;
-            console.log(designerID)
-        } else {}
-
-        params.set("id", designerID);
-
-        window.location.search = params.toString();
-
-        console.log(designerID)
-    })
-
-    $(".backnforth").on("click", function(event){
-        event.preventDefault();
-    })
+    if (designerID > 0) {
+        designerID--;
+        navigateDesigner();
+    }
+});
 	
 	// FUNCTIONS
-	
+	function navigateDesigner() {
+        params.set("id", designerID);
+        window.location.search = params.toString();
+    }
 	
 	// INITIALIZATION
 	// Get designer ID from URL
