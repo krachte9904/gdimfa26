@@ -577,6 +577,46 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		border-radius: calc(var(--1-column)/2);
 	}
 
+	.body-bg-circles-container{
+		position: absolute;
+		z-index: -3;
+		width: 100vw;
+		height: 100%;
+	}
+	.body-bg-circles{
+		position: absolute;
+		width: 610vw;
+		height: 610vw;
+		background-image: url('../images/body-bg.svg');
+		background-blend-mode: multiply;
+		background-size: cover;
+		background-position: center;
+	}
+	.body-bg-circles:nth-of-type(1){
+		top: 0;
+		left: -100vw;
+	}
+	.body-bg-circles:nth-of-type(2){
+		top: 310vw;
+		left: -200vw;
+		rotate: 30deg;
+	}
+	.body-bg-circles:nth-of-type(3){
+		top: 600vw;
+    	left: -170vw;
+		rotate: -60deg;
+	}
+	.body-bg-circles:nth-of-type(4){
+		top: 934vw;
+    	left: -160vw;
+	}
+	.body-bg-circles:nth-of-type(5){
+		top: 1280vw;
+		left: -270vw;
+		rotate: 90deg;
+		width: 540vw;
+		height: 610vw;
+	}
 
 	
 	/* -----hero styles---------- */
@@ -599,7 +639,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		position: absolute;
 		bottom: 10vw;
         left: -35vw;
-		z-index: -1;
+		z-index: -2;
 		width: 200vw;
 		height: 200vw;
 		background-color: var(--golden-hour);
@@ -647,7 +687,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		width: 30%;
 		height: 30%;
 		background-image: url('../images/downArrow.webp');
-		background-size: cover;
+		background-size: contain;
 		background-repeat: no-repeat;
 		background-position: center;
 		border: none;
@@ -713,7 +753,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		position: absolute;
 		top: 50vw;
     	left: -20vw;
-		z-index: -2;
+		z-index: -1;
 		width: 150vw;
 		height: 150vw;
 		background-color: var(--sand);
@@ -876,7 +916,51 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		font-size: 16px;
 	}
 
-	
+	.body-bg-circles-container{
+		position: absolute;
+		z-index: -3;
+		width: 100vw;
+		height: 100%;
+	}
+	.body-bg-circles{
+		position: absolute;
+		width: 200vw;
+		height: 200vw;
+		background-image: url('../images/body-bg.svg');
+		background-blend-mode: multiply;
+		background-size: cover;
+		background-position: center;
+	}
+
+	.body-bg-circles:nth-of-type(1){
+		top: -50vw;
+		left: -50vw;
+	}
+
+	.body-bg-circles:nth-of-type(2){
+		top: 50vw;
+		left: -30vw;
+		rotate: 30deg;
+
+	}
+	.body-bg-circles:nth-of-type(3){
+		top: 150vw;
+		left: -40vw;
+		rotate: -60deg;
+
+	}
+	.body-bg-circles:nth-of-type(4){
+		top: 250vw;
+		left: -30vw;
+	}
+	.body-bg-circles:nth-of-type(5){
+		top: 380vw;
+		left: -50vw;
+		rotate: 90deg;
+	}
+
+
+
 
 
 	
@@ -1002,10 +1086,10 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	.buttonholderimg{
 		display: block;
-		width: 20%;
-		height: 20%;
+		width: 25%;
+		height: 25%;
 		background-image: url('../images/downArrow.webp');
-		background-size: cover;
+		background-size: contain;
 		background-repeat: no-repeat;
 		background-position: center;
 		border: none;
@@ -1025,6 +1109,8 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		background-color: var(--sky-blue);
 		width: 60%;
 		height: 60%;
+		z-index: -1;
+
 	}
 	.hovered {
 		transform: translate(-20%);
@@ -1032,7 +1118,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}	
 	.hovered:nth-of-type(1){
 		transform: translate(20%);
-		z-index: -1;
+		/* z-index: -1; */
 	}
 
 
