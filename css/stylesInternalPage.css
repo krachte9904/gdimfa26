@@ -25,13 +25,20 @@
 body{
 	background-color: var(--twilight);
 	color: var(--cloud);
-	background-image: url(../images/papertexture.jpg),
-	url(../images/bg_circles.svg);
-	background-size: 400px 400px,
-	cover;
+}
+
+.background{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: var(--twilight);
+	background-image: url(../images/papertexture.jpg), url(../images/bg_circles.svg);
+	background-size: 400px 400px, cover;
 	background-blend-mode: overlay;
-	background-repeat: repeat,
-	no-repeat;
+	background-repeat: repeat, no-repeat;
+	z-index: -1;
 }
 
 
@@ -368,11 +375,11 @@ p{
 		border-radius: 50%;
 		position: absolute;
 		position: sticky;
-		top: 120px;
+		/* top: 120px; */
 		overflow: hidden;
 		position: absolute;
-		top: 24vh;
-		box-shadow: 6px 12px 30px rgba(0, 0, 0, 0.25);
+		/* top: 24vh; */
+		top: 200px;
 	}
 
 	/* .main-carousel{
@@ -685,7 +692,6 @@ p{
 		position: sticky;
 		top: 120px;
 		overflow: hidden;
-		box-shadow: 6px 12px 30px rgba(0, 0, 0, 0.25);
 	}
 
 	.carousel-cell{
