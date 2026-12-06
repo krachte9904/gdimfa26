@@ -359,7 +359,18 @@ p{
 	}
 
 	.Q1{
-		padding-top: calc(84vw + 30px);
+		/* padding-top: calc(84vw + 30px); */
+		padding-top: 100%;
+	}
+
+	.carousel-cell{
+		/* width: 45vw; */
+		width: 100%;
+		/* height: 100%; */
+		padding-top: 100%;
+		background-size: cover;
+		background-position: center;
+		/*background-color: var(--cloud);*/
 	}
 
 
@@ -577,7 +588,8 @@ p{
 
 	.carousel-cell{
 		width: 45vw;
-		height: 100%;
+		/* height: 100%; */
+		padding-top: 100%;
 		background-size: cover;
 		background-position: center;
 		/*background-color: var(--cloud);*/

@@ -132,6 +132,10 @@ p{
 
 /* HERO / FEATURE AREA - - - - - - - - */
 
+.buttonContainer{
+	display: block;
+}
+
 
 
 /* ABOUT COSM - - - - - - - - */
@@ -186,30 +190,30 @@ p{
 .designerButton:nth-of-type(4n-3){
 	background-color: var(--sand);
 }
-.designerButton:nth-of-type(4n-3) .designerGradient{
-	background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.4), transparent, transparent);
-}
+/* .designerButton:nth-of-type(4n-3) .designerGradient{
+	background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.9), transparent, transparent);
+} */
 
 .designerButton:nth-of-type(4n-2){
 	background-color: var(--sky-blue);
 }
-.designerButton:nth-of-type(4n-2) .designerGradient{
+/* .designerButton:nth-of-type(4n-2) .designerGradient{
 	background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.4), transparent, transparent);
-}
+} */
 
 .designerButton:nth-of-type(4n-1){
 	background-color: var(--golden-hour);
 }
-.designerButton:nth-of-type(4n-1) .designerGradient{
+/* .designerButton:nth-of-type(4n-1) .designerGradient{
 	background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.4), transparent, transparent);
-}
+} */
 
 .designerButton:nth-of-type(4n){
 	background-color: var(--sunset);
 }
-.designerButton:nth-of-type(4n) .designerGradient{
+/* .designerButton:nth-of-type(4n) .designerGradient{
 	background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.4), transparent, transparent);
-}
+} */
 
 
 /* Other Circles - - */
@@ -532,16 +536,16 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	.designerButton:nth-of-type(4n-3) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-2) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.75), transparent, transparent);
 	}
 
 	.designerText{
@@ -677,8 +681,8 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	.about{
 		position: relative;
 		width: 100vw;
-		height: 100vh;
-		margin-bottom: 20vw;
+		/* height: 100vh; */
+		margin-bottom: 40vw;
 		
 	}
 
@@ -1123,16 +1127,16 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	.designerButton:nth-of-type(4n-3) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-2) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.55), transparent, transparent);
 	}
 
 	.designerText{
@@ -1182,23 +1186,28 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	.designerButton:nth-of-type(2n-1):hover .logoCircle{
 		top: -15%;
 		left: 85%;
-		transition: all .5s;
+		transition: top .5s, left .5s;
 	}
 	.designerButton:nth-of-type(2n-1):hover .smallCircle{
 		top: -20%;
 		left: 55%;
-		transition: all .5s;
+		transition: top .5s, left .5s;
 	}
 
 	.designerButton:nth-of-type(2n):hover .logoCircle{
 		top: -15%;
 		left: -51%;
-		transition: all .5s;
+		transition: top .5s, left .5s;
 	}
 	.designerButton:nth-of-type(2n):hover .smallCircle{
 		top: -20%;
 		left: 3%;
-		transition: all .5s;
+		transition: top .5s, left .5s;
+	}
+
+	.resize-animation-stopper * {
+		animation: none !important;
+		transition: none !important;
 	}
 
 
