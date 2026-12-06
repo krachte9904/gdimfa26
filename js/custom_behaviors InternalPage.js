@@ -102,16 +102,20 @@ fetch("data/designers.json")
             document.getElementById("designerProject").textContent = designer.project;
 
             if (designer.link[0] === "linkedIn") {
-                $("#designerLink").addClass("linkedIn");
+                $("#designerLink1").addClass("linkedIn");
+                $("#designerLink2").addClass("linkedIn");
             }
             if (designer.link[0] === "instagram") {
-                $("#designerLink").addClass("instagram");
+                $("#designerLink1").addClass("instagram");
+                $("#designerLink2").addClass("instagram");
             }
             if (designer.link[0] === "website") {
-                $("#designerLink").addClass("website");
+                $("#designerLink1").addClass("website");
+                $("#designerLink2").addClass("website");
             }
 
-            document.getElementById("designerLink").href = designer.link[1];
+            document.getElementById("designerLink1").href = designer.link[1];
+            document.getElementById("designerLink2").href = designer.link[1];
     
 
         } else {
