@@ -542,10 +542,10 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.75), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(255, 194, 125, 1), rgba(255, 194, 125, 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.75), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(254, 144, 116, 1), rgba(254, 144, 116, 0.75), transparent, transparent);
 	}
 
 	.designerText{
@@ -1133,10 +1133,10 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.55), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(255, 194, 125, 1), rgba(255, 194, 125, 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.55), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(254, 144, 116, 1), rgba(254, 144, 116, 0.55), transparent, transparent);
 	}
 
 	.designerText{
