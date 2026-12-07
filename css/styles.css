@@ -1233,7 +1233,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	.aboutText{
 		position: absolute;
 		left:60vw;
-		bottom: 10vw;
+		bottom: 15vw;
 		width: var(--hero-5-column);
 		display: flex;
 		align-items: center;
@@ -1241,11 +1241,11 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	.aboutText .circle{
 		position: absolute;
-		left: -28vw;
-		top: -28vw;
+		left: -19vw;
+		top: -21vw;
 		z-index: -3;
-		width: 80vw;
- 		height: 80vw;
+		width: 60vw;
+		height: 60vw;
 		background-color: var(--golden-hour);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
