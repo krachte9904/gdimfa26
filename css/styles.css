@@ -143,6 +143,7 @@ p{
 	mix-blend-mode: overlay;
 	isolation: isolate;
 	z-index: 1;
+	pointer-events: none;
 }
 .buttonContainer{
 	display: block;
