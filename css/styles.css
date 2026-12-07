@@ -655,7 +655,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 	.logoMark .circle {
 		position: absolute;
-		bottom: 0;
+		bottom: -11vw;
         left: -35vw;
 		z-index: -2;
 		width: 200vw;
