@@ -144,6 +144,10 @@ p{
 	mix-blend-mode: overlay;
 	isolation: isolate;
 }
+.buttonContainer{
+	display: block;
+}
+
 
 
 /* ABOUT COSM - - - - - - - - */
@@ -198,30 +202,30 @@ p{
 .designerButton:nth-of-type(4n-3){
 	background-color: var(--sand);
 }
-.designerButton:nth-of-type(4n-3) .designerGradient{
-	background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.4), transparent, transparent);
-}
+/* .designerButton:nth-of-type(4n-3) .designerGradient{
+	background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.9), transparent, transparent);
+} */
 
 .designerButton:nth-of-type(4n-2){
 	background-color: var(--sky-blue);
 }
-.designerButton:nth-of-type(4n-2) .designerGradient{
+/* .designerButton:nth-of-type(4n-2) .designerGradient{
 	background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.4), transparent, transparent);
-}
+} */
 
 .designerButton:nth-of-type(4n-1){
 	background-color: var(--golden-hour);
 }
-.designerButton:nth-of-type(4n-1) .designerGradient{
+/* .designerButton:nth-of-type(4n-1) .designerGradient{
 	background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.4), transparent, transparent);
-}
+} */
 
 .designerButton:nth-of-type(4n){
 	background-color: var(--sunset);
 }
-.designerButton:nth-of-type(4n) .designerGradient{
+/* .designerButton:nth-of-type(4n) .designerGradient{
 	background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.4), transparent, transparent);
-}
+} */
 
 
 /* Other Circles - - */
@@ -374,8 +378,8 @@ p{
 
 .designerText{
 	position: absolute;
-	bottom: calc(var(--1-gutter)/2);
 	overflow: visible;
+	/*text-shadow: 0px 3px 10px var(--cloud);*/
 }
 
 .designerButton:nth-of-type(2n-1) .designerText{
@@ -389,60 +393,6 @@ p{
 .designerText h4{
 	line-height: 120%;
 }
-
-
-
-/* DESIGNER HOVER ANIMATIONS - - - - - - - - */
-
-.logoCircle{
-	top: calc(50% - var(--2-column)/2);
-	left: calc(50% - var(--2-column)/2);
-}
-.smallCircle{
-	top: calc(50% - ((var(--1-column) + var(--1-gutter))/2));
-	left: calc(50% - ((var(--1-column) + var(--1-gutter))/2));
-}
-
-
-.designerButton{
-	transition: width .6s, height .6s;
-	/* opacity: .5; */
-}
-
-.logoCircle, .smallCircle{
-	transition: top .6s, left .6s;
-}
-
-.designerButton:hover{
-	/* transform: scale(.95); */
-	width: calc(var(--3-column) - 15px);
-	height: calc(var(--3-column) - 15px);
-	transition: width .5s, height .5s;
-}
-
-.designerButton:nth-of-type(2n-1):hover .logoCircle{
-	top: -15%;
-	left: 85%;
-	transition: all .5s;
-}
-.designerButton:nth-of-type(2n-1):hover .smallCircle{
-	top: -20%;
-	left: 55%;
-	transition: all .5s;
-}
-
-.designerButton:nth-of-type(2n):hover .logoCircle{
-	top: -15%;
-	left: -51%;
-	transition: all .5s;
-}
-.designerButton:nth-of-type(2n):hover .smallCircle{
-	top: -20%;
-	left: 3%;
-	transition: all .5s;
-}
-
-
 
 
 
@@ -537,8 +487,9 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 	h3{ /* Main Headings - Sets Grotesk */
 		/* font-size: 8.75vw; // 28px at 320px viewport */
-		font-size: 8vw; /* Only Peyton's name doesn't fit on one line */
+		/* font-size: 8vw; // Only Peyton's name doesn't fit on one line */
 		/* font-size: 6.7632vw; // Everyone's names fit on one line */ 
+		font-size: 6.7632vw;
 	}
 
 	h4{ /* Subheadings - Basically A Mono */
@@ -558,9 +509,30 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		width: var(--2-column);
 		height: var(--2-column);
 		border-radius: calc(var(--2-column)/2);
-
 		margin-bottom: calc(var(--2-column)*(3/4));
-		/* margin-bottom: var(--2-column); */
+/*	}
+
+	.designerButton:hover{*/
+		/*width: calc(var(--3-column) - 15px);*/
+		/*height: calc(var(--3-column) - 15px);*/
+	}
+
+	.designerButton:nth-of-type(2n-1) .logoCircle{
+		top: -15%;
+		left: 85%;
+	}
+	.designerButton:nth-of-type(2n-1) .smallCircle{
+		top: -20%;
+		left: 55%;
+	}
+
+	.designerButton:nth-of-type(2n) .logoCircle{
+		top: -15%;
+		left: -51%;
+	}
+	.designerButton:nth-of-type(2n) .smallCircle{
+		top: -20%;
+		left: 3%;
 	}
 
 	.designerButton:nth-of-type(2n-1) .designerText{
@@ -576,20 +548,21 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	.designerButton:nth-of-type(4n-3) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-2) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(255, 194, 125, 1), rgba(255, 194, 125, 0.75), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.5), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(254, 144, 116, 1), rgba(254, 144, 116, 0.75), transparent, transparent);
 	}
 
 	.designerText{
 		width: var(--3-column);
+		bottom: calc(var(--1-gutter)/3);
 	}
 
 	.designerText h3{
@@ -1310,20 +1283,21 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	.designerButton:nth-of-type(4n-3) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-2) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n-1) .designerGradient{
-		background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top left, rgba(255, 194, 125, 1), rgba(255, 194, 125, 0.55), transparent, transparent);
 	}
 	.designerButton:nth-of-type(4n) .designerGradient{
-		background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.4), transparent, transparent);
+		background-image: linear-gradient(to top right, rgba(254, 144, 116, 1), rgba(254, 144, 116, 0.55), transparent, transparent);
 	}
 
 	.designerText{
 		white-space: nowrap;
+		bottom: calc(var(--1-gutter)/2);
 	}
 
 	.logoCircle{
@@ -1336,6 +1310,60 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		width: calc(var(--1-column) + var(--1-gutter));
 		height: calc(var(--1-column) + var(--1-gutter));
 		border-radius: calc((var(--1-column) + var(--1-gutter))/2);
+	}
+
+
+	/* DESIGNER HOVER ANIMATIONS - - - - - - - - */
+
+	.logoCircle{
+		top: calc(50% - var(--2-column)/2);
+		left: calc(50% - var(--2-column)/2);
+	}
+	.smallCircle{
+		top: calc(50% - ((var(--1-column) + var(--1-gutter))/2));
+		left: calc(50% - ((var(--1-column) + var(--1-gutter))/2));
+	}
+
+	.designerButton{
+		transition: width .6s, height .6s;
+	}
+
+	.logoCircle, .smallCircle{
+		transition: top .6s, left .6s;
+	}
+
+	.designerButton:hover{
+		/* transform: scale(.95); */
+		width: calc(var(--3-column) - 15px);
+		height: calc(var(--3-column) - 15px);
+		transition: width .5s, height .5s;
+	}
+
+	.designerButton:nth-of-type(2n-1):hover .logoCircle{
+		top: -15%;
+		left: 85%;
+		transition: top .5s, left .5s;
+	}
+	.designerButton:nth-of-type(2n-1):hover .smallCircle{
+		top: -20%;
+		left: 55%;
+		transition: top .5s, left .5s;
+	}
+
+	.designerButton:nth-of-type(2n):hover .logoCircle{
+		top: -15%;
+		left: -51%;
+		transition: top .5s, left .5s;
+	}
+	.designerButton:nth-of-type(2n):hover .smallCircle{
+		top: -20%;
+		left: 3%;
+		transition: top .5s, left .5s;
+	}
+
+	.resize-animation-stopper * {
+		animation: none !important;
+		transition: none !important;
 	}
 
 

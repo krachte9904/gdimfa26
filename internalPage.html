@@ -13,6 +13,8 @@
         <script type="text/javascript" src="js/flickity.pkgd.min.js" ></script>
     </head>
     <body>
+        
+        <div class="background"></div>
 
         <header class="header">
 
@@ -40,17 +42,22 @@
 
                 <div class="profileContainer">
 
-                    <img class="designerPortrait" id="designerPortrait" src="">
+                    <div class="designerPortrait" id="designerPortrait">
+                        <div id="portrait"></div>
+                    </div>
 
                     <div class="profileDetails">
-                        <h2 id="designerName"></h2>
+                        <div class="flexParent">
+                            <h2 id="designerName"></h2>
+                            <div class="profileLinks desktop">
+                                <a id="designerLink2" target="_blank"></a>
+                            </div>
+                        </div>
                         <h4 id="designerBrand"></h4>
                     </div>
 
-                    <div class="profileLinks">
-                        <a id="designerWebsite"></a>
-                        <a id="designerInstagram"></a>
-                        <a id="designerLinkedin"></a>
+                    <div class="profileLinks mobile">
+                        <a id="designerLink1" target="_blank"></a>
                     </div>
 
                 </div>

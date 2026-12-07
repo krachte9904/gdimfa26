@@ -25,13 +25,20 @@
 body{
 	background-color: var(--twilight);
 	color: var(--cloud);
-	background-image: url(../images/papertexture.jpg),
-	url(../images/bg_circles.svg);
-	background-size: 400px 400px,
-	cover;
+}
+
+.background{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: var(--twilight);
+	background-image: url(../images/papertexture.jpg), url(../images/bg_circles.svg);
+	background-size: 400px 400px, cover;
 	background-blend-mode: overlay;
-	background-repeat: repeat,
-	no-repeat;
+	background-repeat: repeat, no-repeat;
+	z-index: -1;
 }
 
 
@@ -107,6 +114,78 @@ p{
 }
 
 
+
+/* DESIGNER PORTRAITS */
+
+.designerPortrait{
+	position: relative;
+	width: 100px;
+	height: 100px;
+	background-color: var(--sunset);
+	border-radius: 50px;
+	border: 1px solid var(--sand);
+	box-sizing: border-box;
+	/*background: url("../images/bleske.webp") -10% 0%/104% no-repeat;*/
+}
+
+#portrait{
+	overflow: visible;
+	position: absolute;
+	inset: 0;
+	top: -20%;
+	left: 0;
+	height: 120%;
+	background-repeat: no-repeat;
+	/*background-color: rgba(0, 0, 0, .2);*/
+	-webkit-clip-path: inset(0 round 50px);
+	clip-path: inset(0 round 50px);
+}
+
+.designerImg{
+	overflow: visible;
+	position: absolute;
+	inset: 0;
+	top: -15%;
+	left: 0;
+	height: 115%;
+	-webkit-clip-path: inset(0 round calc(var(--3-column)/2));
+	clip-path: inset(0 round calc(var(--3-column)/2));
+}
+
+.Q1 h3, .Q2 h3{
+	margin-bottom: 10px;
+}
+
+.Q1{
+	margin-bottom: 20px;
+}
+
+.Q2{
+	margin-bottom: 40px;
+}
+
+
+
+.website{
+	background-image: url(../images/websiteIcon.svg);
+}
+.website:hover{
+	background-color: var(--sunset);
+}
+
+.linkedIn{
+	background-image: url(../images/linkedInLogo.svg);
+}
+.linkedIn:hover{
+	background-color: var(--sunset);
+}
+
+.instagram{
+	background-image: url(../images/instagramLogo.svg);
+}
+.instagram:hover{
+	background-color: var(--sunset);
+}
 
 
 /* MOBILE STYLES ////////////////////////////////////////////////////////////////////////////////////////////////*/
@@ -217,12 +296,6 @@ p{
 		transition: 250ms;
 	}
 
-	.designerPortrait{
-		width: 100px;
-		height: 100px;
-		background-color: #ccc;
-	}
-
 	.content{
 		/*display: flex;*/
 		padding-top: 100px;
@@ -239,17 +312,16 @@ p{
 		line-height: 30px;
 	}
 
-	#designerWebsite{
+	/* #designerWebsite{
 		display: none;
 		background-image: url(../images/websiteIcon.svg);
 	}
 
 	#designerWebsite:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
-	#designerInstagram{
-		display: none;
+	/* #designerInstagram{
 		background-image: url(../images/instagramLogo.svg);
 	}
 
@@ -263,7 +335,7 @@ p{
 
 	#designerLinkedin:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
 	.profileLinks a{
 		text-decoration: none;
@@ -278,11 +350,16 @@ p{
 		order: 1; 
 		border-radius: 50%;
 	}
+
   	.profileDetails {
   		order: 3;
-  		/*background-color: #ccc;*/
-  		justify-content: center;
+		overflow-wrap: break-word;
   	} 
+
+	.designerPortrait{
+		flex: none;
+	}
+	
   	.profileLinks {
   		order: 2;
   		position: relative;
@@ -298,18 +375,34 @@ p{
 		border-radius: 50%;
 		position: absolute;
 		position: sticky;
-		top: 120px;
+		/* top: 120px; */
 		overflow: hidden;
 		position: absolute;
-		top: 24vh;
+		/* top: 24vh; */
+		top: 200px;
 	}
+
+	/* .main-carousel{
+		margin-bottom: 30px;
+	} */
 
 	.Q1{
-		padding-top: calc(84vw + 30px);
+		/* padding-top: calc(84vw + 30px); */
+		padding-top: 105%;
 	}
 
-	.designerPage{
-	margin-bottom: 40px;
+	.carousel-cell{
+		/* width: 45vw; */
+		width: 100%;
+		/* height: 100%; */
+		padding-top: 100%;
+		background-size: cover;
+		background-position: center;
+		/*background-color: var(--cloud);*/
+	}
+
+	.desktop{
+		display: none;
 	}
 
 
@@ -324,9 +417,51 @@ p{
 		width: 95.5%; /* 978px of 1024px, scaled down to tablet */
 	}
 
-	.designerMockups{
-		margin-bottom: 40px;
+	.desktop{
+		display: none;
 	}
+
+	.profileContainer{
+		display: flex;
+	}
+
+	.profileLinks a{
+		text-decoration: none;
+		background-color: var(--cloud);
+		border-radius: 50%;
+		display: block;
+		width: 30px;
+		height: 30px;
+	}
+	
+  	.profileLinks {
+  		order: 2;
+  		position: relative;
+  		top: 70px;
+  		left: -25px;
+  	}
+
+	.designerPortrait {
+		order: 1; 
+		border-radius: 50%;
+	}
+
+  	.profileDetails {
+  		order: 3;
+		overflow-wrap: break-word;
+  	} 
+
+	.designerPortrait{
+		flex: none;
+	}
+	
+  	.profileLinks {
+  		order: 2;
+  		position: relative;
+  		top: 70px;
+  		left: -25px;
+  	}
+
 }
 
 
@@ -464,19 +599,39 @@ p{
 
 	.profileContainer{
 		display: flex;
+		margin-bottom: 30px;
 	}
 
-	.designerPortrait{
-		width: 100px;
-		height: 100px;
-		background-color: #ccc;
-	}
+	/* .profileContainer > *{
+		display: block;
+	} */
 
 	#designerName{
 		line-height: 30px;
+		line-height: 80%;
+		display: flex;
+		margin-right: 10px;
 	}
 
-	#designerWebsite{
+	#designerBrand{
+		line-height: 110%;
+		padding-top: 10px;
+	}
+	
+	.profileDetails {
+		overflow-wrap: break-word;
+  	} 
+
+	.designerPortrait{
+		flex: none;
+	}
+
+	.flexParent{
+		display: flex;
+	}
+
+	
+	/* #designerWebsite{
 		background-image: url(../images/websiteIcon.svg);
 	}
 
@@ -498,9 +653,9 @@ p{
 
 	#designerLinkedin:hover{
 		background-color: var(--sunset);
-	}
+	} */
 
-	.profileLinks a{
+	/* .profileLinks a{
 		text-decoration: none;
 		background-color: var(--cloud);
 		border-radius: 50%;
@@ -508,6 +663,10 @@ p{
 		width: 30px;
 		height: 30px;
 	}
+
+	.profileLinks{
+		align-self: flex-end;
+	} */
 
 	.content{
 		display: flex;
@@ -517,10 +676,6 @@ p{
 		height: 100%;
 	}
 
-	#designerProject{
-		/*background-color: #999;*/
-
-	}
 
 	.designerPage{
 		width: 50%;
@@ -541,13 +696,39 @@ p{
 
 	.carousel-cell{
 		width: 45vw;
-		height: 100%;
+		/* height: 100%; */
+		padding-top: 100%;
 		background-size: cover;
 		background-position: center;
 		/*background-color: var(--cloud);*/
 	}
+}
 
-	.designerMockups{
-		margin-bottom: 40px;
+
+
+/* DESKTOP BUTTON ///////////// */
+@media only screen and (min-width: 1024px){
+
+	.mobile{
+		display: none;
 	}
+
+	.profileLinks a{
+		text-decoration: none;
+		background-color: var(--cloud);
+		border-radius: 50%;
+		display: block;
+		width: 30px;
+		height: 30px;
+	}
+
+	.profileLinks{
+		align-self: flex-end;
+		/* align-self: baseline; */
+	}
+
+	.designerPortrait{
+		margin-right: 20px;
+	}
+
 }
