@@ -768,7 +768,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	    width: 140vw;
     	height: 140vw;
     	right: 15vw;
-    	bottom: 57vw;
+		top: -37vw;
 		background-color: var(--sky-blue);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
@@ -796,11 +796,11 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	.aboutText .circle{
 		position: absolute;
-		top: 76vw;
-		left: -30vw;
+		top: 72vw;
+		left: -17vw;
 		z-index: -1;
-		width: 150vw;
-		height: 160vw;
+		width: 140vw;
+		height: 150vw;
 		background-color: var(--sand);
 		border-radius: 50%;
 		border: 2px solid var(--twilight);
@@ -1219,7 +1219,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		font-size: min(3vw, 36px);
 	}
 	.aboutHeading p{
-		margin-bottom: 1vw;
+		margin-bottom: .2vw;
 	}
 
 	.definition{
