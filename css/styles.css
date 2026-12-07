@@ -1,7 +1,6 @@
 /* GENERAL STYLES - - - - - - - - */
 
 /* CSS Variables */
-/* To use a variable, type var() and put "--" and the variable name in the parenthesis */
 
 :root{
 	--sand: #ecd4b3;
@@ -192,41 +191,24 @@ p{
 	inset: 0;
 }
 
-/* .logoCircle{
-	left: 0;
-	top: 100%;
-} */
-
 
 /* Main Circles + Gradients - - */
 
 .designerButton:nth-of-type(4n-3){
 	background-color: var(--sand);
 }
-/* .designerButton:nth-of-type(4n-3) .designerGradient{
-	background-image: linear-gradient(to top left, rgba(var(--sand-rgb), 1), rgba(var(--sand-rgb), 0.9), transparent, transparent);
-} */
 
 .designerButton:nth-of-type(4n-2){
 	background-color: var(--sky-blue);
 }
-/* .designerButton:nth-of-type(4n-2) .designerGradient{
-	background-image: linear-gradient(to top right, rgba(var(--sky-blue-rgb), 1), rgba(var(--sky-blue-rgb), 0.4), transparent, transparent);
-} */
 
 .designerButton:nth-of-type(4n-1){
 	background-color: var(--golden-hour);
 }
-/* .designerButton:nth-of-type(4n-1) .designerGradient{
-	background-image: linear-gradient(to top left, rgba(var(--golden-hour-rgb), 1), rgba(var(--golden-hour-rgb), 0.4), transparent, transparent);
-} */
 
 .designerButton:nth-of-type(4n){
 	background-color: var(--sunset);
 }
-/* .designerButton:nth-of-type(4n) .designerGradient{
-	background-image: linear-gradient(to top right, rgba(var(--sunset-rgb), 1), rgba(var(--sunset-rgb), 0.4), transparent, transparent);
-} */
 
 
 /* Other Circles - - */
@@ -343,7 +325,7 @@ p{
 	background: url("../images/schulte.webp") 20% 0%/90% no-repeat;
 }
 .schu .logoCircle{
-	background: url("../images/schulte_logo.svg") center/85% no-repeat;
+	background: url("../images/schulte_logo.svg") center/65% no-repeat;
 }
 
 .sieg .designerImg{
@@ -380,7 +362,6 @@ p{
 .designerText{
 	position: absolute;
 	overflow: visible;
-	/*text-shadow: 0px 3px 10px var(--cloud);*/
 }
 
 .designerButton:nth-of-type(2n-1) .designerText{
@@ -487,20 +468,14 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	h3{ /* Main Headings - Sets Grotesk */
-		/* font-size: 8.75vw; // 28px at 320px viewport */
-		/* font-size: 8vw; // Only Peyton's name doesn't fit on one line */
-		/* font-size: 6.7632vw; // Everyone's names fit on one line */ 
 		font-size: 6.7632vw;
 	}
 
 	h4{ /* Subheadings - Basically A Mono */
-		/* font-size: 16px; */
 		font-size: 4.444vw;
 	}
 
 	p{
-		font-size: 14px;
-		/* font-size: 4.375vw; */
 		font-size: 3.888vw;
 	}
 
@@ -511,11 +486,6 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		height: var(--2-column);
 		border-radius: calc(var(--2-column)/2);
 		margin-bottom: calc(var(--2-column)*(3/4));
-/*	}
-
-	.designerButton:hover{*/
-		/*width: calc(var(--3-column) - 15px);*/
-		/*height: calc(var(--3-column) - 15px);*/
 	}
 
 	.designerButton:nth-of-type(2n-1) .logoCircle{
@@ -823,22 +793,6 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 	}
 
-	/* .aboutText p{
-		margin-bottom: var(--1-gutter);
-		width: var(--3-column);
-	}
-	.aboutText p:nth-of-type(2){
-		margin-left: var(--1-column);
-	}
-
-	.aboutText p span{
-		display: block;
-		font-size: 4.3vw;
-		font-weight: 600;
-		margin-left: var(--1-column);
-		margin-bottom: var(--1-gutter);
-		width: var(--3-column);
-	} */
 
 /* -----footer styles---------- */
 	footer{
@@ -871,15 +825,13 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 	footer h5{
 		font-size: 3vw; 
-		margin-bottom: 2vw;  /* Added space between headers and names - Olivia */
+		margin-bottom: 2vw; 
 	}
 	footer p{
-		/* font-size: 2.5vw; */  
-		font-size: 2.777vw;  /* Made text bigger since text gets pretty small on mobile - Olivia */
+		font-size: 2.777vw; 
 	}
 	.socialsMobile{
-		/* width: var(--1-column); */  
-		width: 13vw;  /* Made holder the same size as socials to give teams more space - Olivia */
+		width: 13vw;  
 		display: block;
 		margin-left: auto;
 	}
@@ -899,8 +851,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		margin-bottom: vw;
 	}
 	.teamHolder{
-		/* width: 28.25vw; */
-		width: 28.9vw;  /* Made individual team width a little bigger to utilize the extra width in the overall teams holder - Olivia */
+		width: 28.9vw; 
 	}
 	.map{
 		width: var(--4-column);
@@ -914,7 +865,6 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		text-align: center;
 		margin-left: auto;
 		margin-right: auto;
-		/* font-size: 2vw; */  /* Made .smallCredits an h5 (the same styles as the team headings) - Olivia */
 	}
 	
 }
@@ -971,7 +921,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 	}
 
 	h2{ /* ONLY FOR "EACH OF US, ALL OF US" */
-		font-size: 40px; /* H2 font size is always ~1/3 of H1 font size */
+		font-size: 40px; 
 	}
 
 	h3{ /* Main Headings - Sets Grotesk */
@@ -1434,7 +1384,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 
 	/* -----footer content styles---------- */
 
-	footer h5{  /* Changed h4s in footers to h5 to differentiate them from the bigger h4s used elsewhere - Olivia */
+	footer h5{  
 		font-size: min(1.5vw, 19px);
 		letter-spacing: .2vw;
 	}
