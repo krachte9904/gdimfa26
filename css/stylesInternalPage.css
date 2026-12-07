@@ -336,6 +336,11 @@ p{
 		line-height: 30px;
 	}
 
+	#designerBrand{
+		line-height: 115%;
+		padding-top: 6px;
+	}
+
 	/* #designerWebsite{
 		display: none;
 		background-image: url(../images/websiteIcon.svg);

@@ -566,6 +566,11 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		bottom: calc(var(--1-gutter)/3);
 	}
 
+	.heck .designerText, .kawl .designerText{
+		width: var(--3-column);
+		bottom: -7%;
+	}
+
 	.designerText h3{
 		margin-bottom: .8vw;
 	}
