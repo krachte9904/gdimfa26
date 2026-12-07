@@ -1219,7 +1219,7 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		font-size: min(3vw, 36px);
 	}
 	.aboutHeading p{
-		margin-bottom: 1vw;
+		margin-bottom: .2vw;
 	}
 
 	.definition{
