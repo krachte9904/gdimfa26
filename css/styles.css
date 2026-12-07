@@ -987,6 +987,8 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer p{
 		width: 100vw;
 		height: 100%;
 		mix-blend-mode: multiply;
+		overflow: hidden;
+
 	}
 	.body-bg-circles{
 		position: absolute;
